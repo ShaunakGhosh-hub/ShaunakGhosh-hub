@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shaunakghosh-hub" alt="shaunakghosh-hub" /></a> </p>
 
-- 🔭 I’m currently working on [G-Link](https://shaunakghosh-hub.github.io/G-Link/)
+- 🔭 I’m currently working on [G-Link](https://shaunakghosh-hub.github.io/Dali/)
 
 - 🌱 I’m currently learning **flask,pytorch**
 
