@@ -16,7 +16,8 @@
 
 ## 💻 Featured Projects
 
-### 1. HTTP/1.1 Server – Node.js
+### 1. HTTP/1.1 Server – Node.js 
+<a href="https://github.com/ShaunakGhosh-hub/ForgeHTTP" target="_blank">ForgeHTTP</a>
 A learning-focused HTTP/1.1 server built from raw TCP sockets in Node.js, featuring custom request parsing, routing, middleware, validation, and automated tests.
 
 **Tech Stack:** Node.js, JavaScript, TCP Sockets, HTTP/1.1
