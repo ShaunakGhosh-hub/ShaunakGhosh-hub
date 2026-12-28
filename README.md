@@ -8,7 +8,7 @@
 
 ## 🚀 About Me
 
-- 🔭 Currently working on [DALI – A Full Stack Web System](https://github.com/ShaunakGhosh-hub/Dali)
+- 🔭 Currently working on [AdBlock Extension]
 - 🌱 Currently learning **Flask, PyTorch, Backend Engineering**
 - 👨‍💻 Explore my projects: [Portfolio](https://shaunakghosh-hub.github.io/SHAUNAK/)
 - 💬 Ask me about **Java, React, Node.js and Backend Development**
