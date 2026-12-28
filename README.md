@@ -16,8 +16,7 @@
 
 ## 💻 Featured Projects
 
-### 1. HTTP/1.1 Server – Node.js 
-<a href="https://github.com/ShaunakGhosh-hub/ForgeHTTP" target="_blank">ForgeHTTP</a>
+### 1. <a href="https://github.com/ShaunakGhosh-hub/ForgeHTTP" target="_blank">HTTP/1.1 Server – Node.js </a>
 A learning-focused HTTP/1.1 server built from raw TCP sockets in Node.js, featuring custom request parsing, routing, middleware, validation, and automated tests.
 
 **Tech Stack:** Node.js, JavaScript, TCP Sockets, HTTP/1.1
@@ -27,7 +26,7 @@ A browser extension project focused on blocking ads and trackers while addressin
 
 **Tech Stack:** JavaScript, React, Chrome Extensions API, Manifest V3
 
-### 3. DALI – Full Stack Web System
+### 3. <a href="https://github.com/ShaunakGhosh-hub/Dali" target="_blank">DALI – Full Stack Web System</a>
 A full-stack web application focused on building an integrated and functional web system.
 
 ## 🤝 Connect With Me
