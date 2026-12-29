@@ -21,7 +21,7 @@ A learning-focused HTTP/1.1 server built from raw TCP sockets in Node.js, featur
 
 **Tech Stack:** Node.js, JavaScript, TCP Sockets, HTTP/1.1
 
-### 2. AntiBlock – Browser Extension
+### 2. <a href="https://github.com/ShaunakGhosh-hub/AdMute" target="blank">AdMute</a>
 A browser extension project focused on blocking ads and trackers while addressing websites that implement anti-adblock detection mechanisms. Exploring site-specific compatibility rules and browser-level request handling.
 
 **Tech Stack:** JavaScript, React, Chrome Extensions API, Manifest V3
